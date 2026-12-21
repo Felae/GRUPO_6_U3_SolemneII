@@ -19,7 +19,7 @@ Desarrollar un dashboard interactivo en Python para analizar la distribución de
 
 [Dashboard en Streamlit](https://grupo6-salud-chile-uss.streamlit.app/)
 
-El dashboard puede utilizarse desde el navegador. No es requerida autentificación.
+El dashboard puede utilizarse desde el navegador. La aplicación web y el repositorio GitHub son de acceso público y no requieren autenticación. Solo se necesita una conexión a internet.
 
 ## Fuente de datos y metodología
 
